@@ -24,6 +24,8 @@ Double-click the launch file to start.
 
 Drag and drop your files or select a folder to begin transcribing!
 
+Video Tutorials:https://www.youtube.com/watch?v=GehjCg3F-A0
+
 ## System Requirements
 
 Operating System: Windows 10 or Windows 11.
